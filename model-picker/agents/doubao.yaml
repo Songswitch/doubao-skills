@@ -1,0 +1,7 @@
+interface:
+  display_name: "模型选型顾问"
+  short_description: "按任务难度评估该用哪个模型、大概烧多少额度"
+  default_prompt: "使用 $model-picker 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
